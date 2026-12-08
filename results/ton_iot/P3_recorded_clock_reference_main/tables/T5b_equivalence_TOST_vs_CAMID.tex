@@ -1,0 +1,17 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+baseline & runs & mean difference (CAMID - baseline) & 90\% CI low & 90\% CI high & TOST p (margin 0.01) & equivalent at ±0.01 & TOST p (margin 0.02) & equivalent at ±0.02 & TOST p (margin 0.03) & equivalent at ±0.03 \\
+\midrule
+Network-only & 5 & 0.0054 & -0.0044 & 0.0153 & 0.1889 & False & 0.0171 & True & 0.0030 & True \\
+Host-only & 5 & 0.0615 & 0.0099 & 0.1131 & 0.9498 & False & 0.9192 & False & 0.8685 & False \\
+Context-only & 5 & 0.0373 & 0.0132 & 0.0613 & 0.9636 & False & 0.8998 & False & 0.7230 & False \\
+Naive early fusion & 5 & -0.0091 & -0.0354 & 0.0172 & 0.4723 & False & 0.2130 & False & 0.0825 & False \\
+Naive late fusion (avg. softmax) & 5 & 0.0016 & -0.0071 & 0.0103 & 0.0549 & False & 0.0054 & True & 0.0011 & True \\
+Naive late fusion (majority vote) & 5 & -0.0036 & -0.0253 & 0.0182 & 0.2811 & False & 0.0913 & False & 0.0304 & True \\
+Random forest (flattened) & 5 & 0.0105 & -0.0030 & 0.0241 & 0.5313 & False & 0.1056 & False & 0.0189 & True \\
+Gradient boosting (flattened) & 5 & -0.0151 & -0.0323 & 0.0022 & 0.7175 & False & 0.2869 & False & 0.0690 & False \\
+Concatenation fusion & 5 & 0.0007 & -0.0063 & 0.0077 & 0.0239 & True & 0.0021 & True & 0.0004 & True \\
+Attention, no context & 5 & -0.0023 & -0.0056 & 0.0010 & 0.0040 & True & 0.0002 & True & 0.0000 & True \\
+Attention + context token & 5 & -0.0069 & -0.0215 & 0.0077 & 0.3374 & False & 0.0640 & False & 0.0139 & True \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Re-evaluating Multi-View Intrusion Detection for IoT: Temporal Leakage, Label Quality and Fusion Design (code and results)"
+authors:
+  - family-names: Er-Rahmani
+    given-names: Ahmed
+    affiliation: "Mohammed V University in Rabat"
+  - family-names: El Ghmary
+    given-names: Mohamed
+    affiliation: "ENSAM, Mohammed V University in Rabat"
+  - family-names: Echoukairi
+    given-names: Hassan
+    affiliation: "Mohammed V University in Rabat"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT

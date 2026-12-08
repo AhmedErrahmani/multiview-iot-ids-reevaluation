@@ -1,0 +1,8 @@
+data/
+*_work*/
+models/
+*.pkl
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+paper_figures/

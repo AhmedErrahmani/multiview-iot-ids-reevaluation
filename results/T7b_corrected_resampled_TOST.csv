@@ -1,0 +1,23 @@
+dataset,baseline,mean_difference,p_paired_t,p_wilcoxon,p_corrected_resampled_t,ci90_corrected_low,ci90_corrected_high,equivalent_corrected_0.01,equivalent_corrected_0.02,equivalent_corrected_0.03
+TON_IoT,Network-only,0.0054,0.3046,0.375,0.4614,-0.0087,0.0195,False,True,True
+TON_IoT,Host-only,0.0615,0.0639,0.0625,0.1522,-0.0128,0.1358,False,False,False
+TON_IoT,Context-only,0.0373,0.0298,0.0625,0.083,0.0027,0.0719,False,False,False
+TON_IoT,Naive early fusion,-0.0091,0.5018,0.625,0.6348,-0.0469,0.0287,False,False,False
+TON_IoT,Naive late fusion (avg. softmax),0.0016,0.7082,0.8125,0.7991,-0.0109,0.0141,False,True,True
+TON_IoT,Naive late fusion (majority vote),-0.0036,0.7457,0.625,0.8185,-0.0349,0.0277,False,False,False
+TON_IoT,Random forest (flattened),0.0105,0.1734,0.3125,0.3151,-0.009,0.03,False,False,False
+TON_IoT,Gradient boosting (flattened),-0.0151,0.1357,0.0625,0.2642,-0.0399,0.0097,False,False,False
+TON_IoT,Concatenation fusion,0.0007,0.8382,0.8125,0.8898,-0.0094,0.0108,False,True,True
+TON_IoT,"Attention, no context",-0.0023,0.2154,0.375,0.3654,-0.0071,0.0025,True,True,True
+TON_IoT,Attention + context token,-0.0069,0.369,0.625,0.5222,-0.0279,0.0141,False,False,True
+X-IIoTID,Network-only,0.0127,0.5094,0.625,0.667,-0.0457,0.0711,False,False,False
+X-IIoTID,Host-only,0.4462,0.0,0.0625,0.0001,0.3793,0.5131,False,False,False
+X-IIoTID,Context-only,0.7171,0.0,0.0625,0.0,0.6521,0.7821,False,False,False
+X-IIoTID,Naive early fusion,0.0298,0.1488,0.1875,0.3168,-0.0258,0.0854,False,False,False
+X-IIoTID,Naive late fusion (avg. softmax),0.0213,0.0675,0.125,0.1861,-0.0072,0.0498,False,False,False
+X-IIoTID,Naive late fusion (majority vote),0.2518,0.0004,0.0625,0.0021,0.1761,0.3275,False,False,False
+X-IIoTID,Random forest (flattened),-0.0197,0.3914,0.4375,0.5714,-0.0879,0.0485,False,False,False
+X-IIoTID,Gradient boosting (flattened),0.0142,0.4307,0.4375,0.6052,-0.0398,0.0682,False,False,False
+X-IIoTID,Concatenation fusion,0.0195,0.1766,0.3125,0.3531,-0.0201,0.0591,False,False,False
+X-IIoTID,"Attention, no context",0.0177,0.2637,0.3125,0.4505,-0.0275,0.0629,False,False,False
+X-IIoTID,Attention + context token,0.0011,0.944,1.0,0.9626,-0.0459,0.0481,False,False,False

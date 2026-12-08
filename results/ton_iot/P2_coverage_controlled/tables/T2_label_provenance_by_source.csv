@@ -1,0 +1,8 @@
+class,windows,seen_by_network,seen_by_linux,seen_by_windows,seen_by_iot,seen_by_gt,not_seen_by_network
+backdoor,2398,2378,0,686,2375,2398,20
+ddos,1369,1367,1272,1147,1039,1369,2
+mitm,122,92,44,3,0,122,30
+password,1148,1053,1147,863,951,1148,95
+ransomware,164,0,0,0,164,164,164
+scanning,162,154,134,41,153,162,8
+xss,602,602,596,372,87,602,0

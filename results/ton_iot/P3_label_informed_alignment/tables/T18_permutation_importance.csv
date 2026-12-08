@@ -1,0 +1,49 @@
+level,feature,macro_f1_drop
+modality,network,0.6587613566791002
+modality,host,0.05156640344594843
+network,net:log_n,0.010427104852440139
+context,weather:humidity_last,0.00941807102587866
+context,gps_tracker:latitude_std,0.00941807102587866
+network,net:frac_dns_aa,0.00941807102587866
+network,net:max_dst_pkts,0.00941807102587866
+network,net:frac_conn_state=rstr,0.00941807102587866
+network,net:frac_dns_rd,0.00941807102587866
+context,weather:temperature_std,0.00941807102587866
+network,net:frac_proto=tcp,0.00941807102587866
+host,linux/process:max_exc,0.00941807102587866
+network,net:frac_conn_state=sf,0.00941807102587866
+network,net:frac_dns_qtype=2,0.00941807102587866
+network,net:std_src_ip_bytes,0.00941807102587866
+network,net:frac_proto=udp,0.008760619220523957
+modality,context,0.00449369187837978
+network,net:frac_dns_ra,0.003387541479147327
+network,net:mean_src_bytes,0.002385302581802806
+network,net:frac_dns_qtype=1,0.0011880928017422576
+network,net:mean_dst_bytes,0.0011880928017422576
+network,net:frac_conn_state=s0,0.0008684095150260918
+host,windows/w7:mean_network_i(intel r _pro_1000mt) bytes total sec,0.0
+host,windows/w7:mean_process(_total) io other bytes sec,0.0
+host,windows/w7:mean_process(_total) page file bytes peak,0.0
+host,windows/w7:mean_processor(_total) c1 transitions sec,0.0
+host,windows/w7:mean_processor(_total) pct_ dpc time,0.0
+host,windows/w7:mean_processor(_total) pct_ privileged time,0.0
+host,windows/w7:mean_process(_total) virtual bytes peak,0.0
+host,windows/w7:mean_processor(_total) dpcs queued sec,0.0
+host,windows/w7:mean_process(_total) pct_ user time,0.0
+host,windows/w7:mean_processor(_total) interrupts sec,0.0
+host,windows/w7:mean_process(_total) pool paged bytes,0.0
+host,windows/w7:mean_process(_total) page file bytes,0.0
+host,windows/w7:mean_process(_total) io write operations sec,0.0
+host,windows/w7:mean_process(_total) working set peak,0.0
+context,weather:temperature_dev_from_baseline,0.0
+context,thermostat:thermostat_status_dev_from_baseline,0.0
+context,thermostat:current_temperature_dev_from_baseline,0.0
+context,motion_light:light_status_dev_from_baseline,0.0
+context,motion_light:motion_status_dev_from_baseline,0.0
+context,modbus:fc4_read_coil_dev_from_baseline,0.0
+context,modbus:fc2_read_discrete_value_dev_from_baseline,0.0
+context,modbus:fc1_read_input_register_dev_from_baseline,0.0
+context,garage_door:sphone_signal_dev_from_baseline,0.0
+context,garage_door:door_state_dev_from_baseline,0.0
+context,gps_tracker:latitude_dev_from_baseline,0.0
+context,fridge:temp_condition_dev_from_baseline,0.0

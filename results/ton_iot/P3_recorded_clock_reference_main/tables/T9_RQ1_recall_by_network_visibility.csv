@@ -1,0 +1,13 @@
+model,attack windows seen by network,recall (seen),attack windows NOT seen by network,recall (not seen),recall (not seen) 95% CI
+Network-only,6012,0.9940119760479041,0,,n/a
+Host-only,6012,0.9677312042581504,0,,n/a
+Context-only,6012,0.9539254823685961,0,,n/a
+Naive early fusion,6012,0.9976713240186295,0,,n/a
+Naive late fusion (avg. softmax),6012,0.9988356620093147,0,,n/a
+Naive late fusion (majority vote),6012,0.9958416500332667,0,,n/a
+Random forest (flattened),6012,0.9815369261477046,0,,n/a
+Gradient boosting (flattened),6012,0.9986693280106453,0,,n/a
+Concatenation fusion,6012,0.9976713240186295,0,,n/a
+"Attention, no context",6012,0.9971723220226214,0,,n/a
+Attention + context token,6012,0.9981703260146374,0,,n/a
+CAMID (FiLM + attention),6012,0.9960079840319361,0,,n/a

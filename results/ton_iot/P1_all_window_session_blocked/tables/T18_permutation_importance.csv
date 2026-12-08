@@ -1,0 +1,49 @@
+level,feature,macro_f1_drop
+modality,network,0.4512174768957909
+modality,host,0.16044228159018725
+modality,context,0.08793969244201671
+network,net:log_nuniq_dst_ip,0.0660013058996981
+network,net:log_nuniq_dst_port,0.0518980760638903
+host,linux/memory:log_n,0.012003200798208047
+network,net:std_duration,0.011232088026937759
+context,weather:log_n,0.010985336361071685
+network,net:mean_src_bytes,0.009712297329607322
+network,net:mean_dst_bytes,0.009615948354055659
+context,weather:humidity_mean,0.008957087227956628
+context,weather:temperature_last,0.008805550919638194
+network,net:std_dst_pkts,0.008568682899561364
+context,gps_tracker:log_n,0.007825856256002295
+host,linux/process:max_tslpi,0.007701932025232172
+host,linux/memory:max_rgrow,0.007308717048836066
+context,thermostat:thermostat_status_mean,0.006951044461012024
+host,linux/memory:log_nuniq_cmd,0.006908469969499786
+context,weather:pressure_last,0.006857231160590338
+network,net:max_src_ip_bytes,0.0067988469775071
+host,linux/disk:mean_dsk,0.006576364146109626
+network,net:mean_dst_pkts,0.006401544452473762
+network,net:mean_src_pkts,0.006185722244289371
+host,windows/w10:mean_process_pct_ user_time,0.005729830916808454
+context,thermostat:present,0.0055173695954535695
+host,windows/w7:mean_memory cache bytes peak,0.0052857031580603175
+context,thermostat:current_temperature_last,0.004889202203806509
+host,windows/w7:mean_process(_total) pool nonpaged bytes,0.004799729705826317
+network,net:frac_conn_state=s2,0.00472822710853249
+network,net:frac_proto=udp,0.004522075619177501
+host,linux/memory:mean_rsize,0.004467966529074219
+network,net:frac_ssl_version=tlsv10,0.004434332928351936
+host,windows/w7:mean_process(_total) private bytes,0.004393287180102123
+context,thermostat:current_temperature_mean,0.004323815555616672
+host,linux/process:log_nuniq_pid,0.0042789417617348224
+host,windows/w7:mean_process(_total) working set peak,0.004273247789377765
+host,linux/process:max_nice,0.004146129723149317
+network,net:max_duration,0.003975869045755531
+host,windows/w7:mean_memory transition pages repurposed sec,0.003975754802813314
+host,linux/process:max_pri,0.003963702645899847
+network,net:frac_service=dns,0.003908905104372362
+network,net:std_src_ip_bytes,0.003657022098976892
+context,modbus:log_n,0.0036309985464781924
+context,modbus:fc3_read_holding_register_dev_from_baseline,0.0031618559151432857
+context,fridge:present,0.003063232423323292
+context,garage_door:sphone_signal_std,0.002681300892751093
+context,motion_light:motion_status_mean,0.0026224781820771703
+context,modbus:fc4_read_coil_std,0.0025481263843961655

@@ -1,0 +1,16 @@
+label sources,windows with an attack vote,ambiguous (>= 2 classes),ambiguous %
+all label sources,8472,7926,93.6
+network only,8472,0,0.0
+linux only,8034,7829,97.4
+windows only,4566,1532,33.6
+iot only,5340,287,5.4
+gt only,8472,7926,93.6
+network + gt,8472,7926,93.6
+network + linux,8472,7846,92.6
+network + iot,8472,287,3.4
+network + windows,8472,1730,20.4
+all except network,8472,7926,93.6
+all except linux,8472,7926,93.6
+all except windows,8472,7926,93.6
+all except iot,8472,7926,93.6
+all except gt,8472,7847,92.6

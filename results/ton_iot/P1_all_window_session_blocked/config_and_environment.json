@@ -1,0 +1,96 @@
+{
+  "CFG": {
+    "DATA_ZIP": "TON_IoT_Processed_GroundTruth.zip",
+    "WORK_DIR": "camid_work",
+    "OUT_DIR": "camid_outputs",
+    "QUICK": false,
+    "BASE_STEP_S": 5,
+    "T": 6,
+    "T_ABLATION": [
+      3,
+      6,
+      12
+    ],
+    "TZ_OFFSET_MIN": {},
+    "OFFSET_SEARCH_H": 14,
+    "MIN_JACCARD": 0.05,
+    "HOST_SOURCES": [
+      "linux",
+      "windows"
+    ],
+    "HOST_STATS": {
+      "linux": [
+        "mean",
+        "max"
+      ],
+      "windows": [
+        "mean"
+      ]
+    },
+    "LABEL_SOURCES": [
+      "network",
+      "linux",
+      "windows",
+      "iot",
+      "gt"
+    ],
+    "MIN_ATTACK_COUNT": 2,
+    "MIN_ATTACK_FRAC": 0.02,
+    "DROP_WEAK": true,
+    "DROP_AMBIGUOUS": false,
+    "COVERAGE_MODE": "any",
+    "CTX_BASELINE_WINDOWS": 20,
+    "SPLIT_FRACS": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "NORMAL_BLOCK_WINDOWS": 40,
+    "MIN_UNITS_PER_CLASS": 6,
+    "MAX_GAP_WINDOWS": 1,
+    "N_RUNS": 5,
+    "N_RUNS_ABL": 3,
+    "EPOCHS": 80,
+    "PATIENCE": 12,
+    "BATCH": 512,
+    "LR": 0.001,
+    "WD": 0.0001,
+    "D": 128,
+    "HEADS": 4,
+    "DROPOUT": 0.1,
+    "P_DROP": 0.2,
+    "LOSS": "weighted_ce",
+    "FOCAL_GAMMA": 2.0,
+    "CTX_ENCODER": "linear",
+    "CLIP": 8.0,
+    "D_SMALL": 64,
+    "NOISE_VARIANTS": {
+      "loss10_jit1s": [
+        0.1,
+        1.0
+      ],
+      "loss20_jit2s": [
+        0.2,
+        2.0
+      ]
+    },
+    "EDGE_CORES": 4,
+    "EDGE_RAM_GB": 4,
+    "EDGE_N_SINGLE": 2000,
+    "CHUNK_ROWS": 1000000,
+    "SEED": 2026
+  },
+  "ENV": {
+    "python": "3.14.4",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "platform": "Linux-7.0.0-44-generic-x86_64-inconnu-with-glibc2.43",
+    "cpu_count": 32,
+    "device": "cuda",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_capability": "12.0",
+    "cuda": "12.8",
+    "ram_gb": 32.5
+  }
+}

@@ -1,0 +1,19 @@
+,Gateway tier (full CAMID),"Constrained tier (no Transformer, d=64)","Constrained tier, dynamic int8"
+parameters,607111.0,155399.0,51776.0
+state_dict_mb,2.4412,0.631,0.3291
+flops_per_window,3179264.0,1220992.0,414720.0
+torchscript_mb,2.511,0.6948,0.4141
+latency_ms_median,1.0667,0.4065,0.6527
+latency_ms_p95,1.1489,0.49,0.7666
+latency_ms_mean,1.0684,0.4153,0.6628
+throughput_per_s,19707.689,46829.9456,39720.3491
+process_peak_rss_mb,770.8646,761.9714,760.974
+model_and_inference_mb,51.9518,43.0,42.0768
+macro_f1,0.9563,0.9519,0.9519
+fpr,0.0025,0.002,0.002
+within_RAM_budget,1.0,1.0,1.0
+parameters reduction vs gateway (%),0.0,74.4035,91.4717
+state_dict_mb reduction vs gateway (%),0.0,74.1528,86.519
+flops_per_window reduction vs gateway (%),0.0,61.5951,86.9555
+latency_ms_median reduction vs gateway (%),0.0,61.8921,38.8087
+model_and_inference_mb reduction vs gateway (%),0.0,17.231,19.008

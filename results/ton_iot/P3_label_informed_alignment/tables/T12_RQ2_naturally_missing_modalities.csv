@@ -1,0 +1,4 @@
+model,subgroup,windows,accuracy,macro_f1
+"Attention, no context",all three present,7493,0.9958646754768082,0.9260306670317495
+CAMID (FiLM + attention),all three present,7493,0.9966772014929735,0.9246548953008382
+Concatenation fusion,all three present,7493,0.9961477213516071,0.9193348697144283

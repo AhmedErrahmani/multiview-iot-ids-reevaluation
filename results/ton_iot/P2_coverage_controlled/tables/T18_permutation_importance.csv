@@ -1,0 +1,49 @@
+level,feature,macro_f1_drop
+modality,network,0.41565430652403124
+modality,context,0.1213304377965162
+modality,host,0.04183937157508999
+network,net:frac_dns_qtype=1,0.019262161921325793
+network,net:frac_dns_ra,0.018504884786999853
+network,net:frac_service=http,0.013972189092304577
+network,net:frac_dns_query,0.01391289292447384
+network,net:frac_service=ftp,0.013817346991735757
+network,net:logsum_src_pkts,0.013008693695510054
+network,net:frac_conn_state=shr,0.009857942041809786
+context,weather:pressure_mean,0.007825310151548415
+network,net:frac_service=ssl,0.007718084401480807
+network,net:frac_conn_state=s1,0.007527013021484508
+network,net:log_n,0.006376975529040485
+context,thermostat:log_n,0.004442714144569759
+context,weather:log_n,0.004440745379002742
+network,net:max_dst_pkts,0.004397274900287185
+host,windows/w7:mean_processor(_total) pct_ dpc time,0.0042723414650085445
+network,net:mean_src_ip_bytes,0.00403395352377367
+host,windows/w10:mean_network_i(intel r _82574l_gnc) tcp active rsc connections,0.0037473995257893966
+context,thermostat:current_temperature_dev_from_baseline,0.0036635053421247843
+network,net:frac_weird_name,0.0036635053421247843
+host,linux/process:mean_pri,0.0036635053421247843
+network,net:max_src_ip_bytes,0.0036635053421247843
+context,garage_door:door_state_last,0.0036635053421247843
+context,motion_light:motion_status_last,0.0036635053421247843
+network,net:frac_service=-,0.003615608242549362
+host,windows/w10:mean_network_i(intel r _82574l_gnc) packets sent unicast sec,0.0035202698094480844
+host,windows/w10:mean_network_i(intel r _82574l_gnc) packets sent sec,0.0032879018849309993
+host,windows/w10:mean_network_i(intel r _82574l_gnc) packets received sec,0.0029066683659251247
+context,garage_door:door_state_std,0.002423386098937552
+host,windows/w10:mean_memory standby cache reserve bytes,0.002423386098937552
+context,thermostat:present,0.0020434169784229184
+host,windows/w7:mean_memory transition faults sec,0.001813932844621724
+host,windows/w10:mean_memory free system page table entries,0.001813932844621724
+host,windows/w10:mean_network_i(intel r _82574l_gnc) bytes total sec,0.001813932844621724
+host,windows/w10:mean_memory system cache resident bytes,0.001813932844621724
+host,windows/w10:mean_memory cache bytes peak,0.001813932844621724
+host,windows/w10:mean_network_i(intel r _82574l_gnc) current bandwidth,0.001813932844621724
+context,thermostat:current_temperature_mean,0.001813932844621724
+host,windows/w10:mean_memory available mbytes,0.001813932844621724
+context,gps_tracker:longitude_std,0.0017383495118818981
+host,windows/w7:mean_network_i(intel r _pro_1000mt) packets received unicast sec,0.0016813468580787472
+context,weather:pressure_last,0.001448943934324376
+context,weather:humidity_mean,0.0006314820853292602
+context,motion_light:motion_status_dev_from_baseline,0.0006088361228837602
+context,weather:humidity_dev_from_baseline,0.0006088361228837602
+context,motion_light:motion_status_std,0.0006088361228837602

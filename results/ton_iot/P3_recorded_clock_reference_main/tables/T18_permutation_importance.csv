@@ -1,0 +1,49 @@
+level,feature,macro_f1_drop
+modality,network,0.7223360067473774
+network,net:log_nuniq_dst_port,0.04093641351481225
+modality,host,0.005400530418651073
+modality,context,0.004096997076720399
+network,net:log_nuniq_dst_ip,0.0034587940651259474
+network,net:frac_proto=tcp,0.002049832127209661
+network,net:frac_service=ftp,0.0020493943854668073
+host,linux/process:log_nuniq_cmd,0.0020493943854668073
+context,weather:log_n,0.001201780602529623
+network,net:std_src_pkts,0.001201780602529623
+network,net:frac_dns_qtype=255,0.0011086397273221138
+network,net:std_duration,0.0011080933173042151
+network,net:max_src_bytes,0.0010304483004924814
+host,windows/w7:mean_memory system code total bytes,0.0010304483004924814
+network,net:frac_dns_rejected,0.0010304483004924814
+context,weather:humidity_last,0.0010304483004924814
+host,windows/w10:mean_process_thread count,0.0010304483004924814
+host,windows/w10:mean_process_io_write_bytes_sec,0.0010304483004924814
+host,windows/w10:mean_memory transition faults sec,0.0010304483004924814
+host,windows/w10:mean_network_i(intel r _82574l_gnc) tcp active rsc connections,0.0010304483004924814
+host,windows/w10:mean_processor_pct_ c1_time,0.0010304483004924814
+host,linux/memory:log_n,0.0010304483004924814
+network,net:mean_dst_ip_bytes,0.0010304483004924814
+host,windows/w7:mean_process(_total) io other operations sec,0.0010304483004924814
+host,windows/w7:mean_process(_total) page file bytes,0.0010304483004924814
+network,net:mean_dst_pkts,0.0010304483004924814
+context,motion_light:light_status_mean,0.0010304483004924814
+network,net:mean_dst_bytes,0.0010304483004924814
+host,linux/memory:max_majflt,0.0010304483004924814
+host,linux/process:log_n,0.0010304483004924814
+network,net:frac_conn_state=shr,0.0010304483004924814
+host,windows/w10:mean_logicaldisk(_total) split io sec,0.0010304483004924814
+network,net:frac_conn_state=rstr,0.0010304483004924814
+network,net:frac_conn_state=s2,0.0010304483004924814
+host,windows/w7:mean_processor(_total) pct_ interrupt time,0.0010304483004924814
+host,windows/w10:mean_logicaldisk(_total) disk bytes sec,0.00018255742903527938
+context,motion_light:light_status_dev_from_baseline,0.0
+context,motion_light:motion_status_dev_from_baseline,0.0
+context,modbus:fc4_read_coil_dev_from_baseline,0.0
+context,garage_door:sphone_signal_dev_from_baseline,0.0
+context,gps_tracker:longitude_dev_from_baseline,0.0
+context,gps_tracker:latitude_dev_from_baseline,0.0
+context,fridge:temp_condition_dev_from_baseline,0.0
+context,weather:humidity_dev_from_baseline,0.0
+context,weather:temperature_std,0.0
+context,weather:present,0.0
+context,thermostat:thermostat_status_last,0.0
+context,thermostat:thermostat_status_std,0.0

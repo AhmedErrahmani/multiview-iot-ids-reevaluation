@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+condition & all present & no network & no host & no context & network only & host only & context only \\
+model &  &  &  &  &  &  &  \\
+\midrule
+CAMID, p\_drop=0 & 0.9549 & 0.6861 & 0.9474 & 0.9513 & 0.8616 & 0.3790 & 0.4331 \\
+CAMID, p\_drop=0.1 & 0.9552 & 0.9223 & 0.9392 & 0.9530 & 0.9509 & 0.7520 & 0.8327 \\
+CAMID (FiLM + attention) & 0.9536 & 0.9050 & 0.9546 & 0.9542 & 0.9527 & 0.7717 & 0.7980 \\
+CAMID, p\_drop=0.3 & 0.9736 & 0.9216 & 0.9616 & 0.9632 & 0.9613 & 0.8408 & 0.8490 \\
+Concatenation fusion & 0.9541 & 0.8959 & 0.9514 & 0.9539 & 0.9544 & 0.7431 & 0.8255 \\
+\bottomrule
+\end{tabular}

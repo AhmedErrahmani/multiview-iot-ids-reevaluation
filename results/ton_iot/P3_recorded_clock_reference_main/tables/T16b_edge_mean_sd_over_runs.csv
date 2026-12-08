@@ -1,0 +1,27 @@
+,Gateway tier (full CAMID),"Constrained tier (no Transformer, d=64)","Constrained tier, dynamic int8"
+parameters (mean),606601.0,155145.0,51392.0
+parameters (std),384.0,192.0,192.0
+state_dict_mb (mean),2.4392,0.63,0.3277
+state_dict_mb (std),0.0015,0.0008,0.0008
+flops_per_window (mean),3170560.0,1216640.0,410112.0
+flops_per_window (std),4608.0,2304.0,2304.0
+torchscript_mb (mean),2.509,0.6938,0.4128
+torchscript_mb (std),0.006,0.0008,0.0016
+latency_ms_median (mean),1.07,0.4333,0.6832
+latency_ms_median (std),0.0558,0.0187,0.0595
+latency_ms_p95 (mean),1.2294,0.5617,0.756
+latency_ms_p95 (std),0.022,0.0661,0.0821
+latency_ms_mean (mean),1.0811,0.4471,0.6873
+latency_ms_mean (std),0.0516,0.0238,0.0621
+throughput_per_s (mean),17501.3384,43075.336,35203.1022
+throughput_per_s (std),1295.5815,2305.1327,3773.5107
+process_peak_rss_mb (mean),769.4232,761.2982,760.3086
+process_peak_rss_mb (std),1.3607,0.0738,0.5016
+model_and_inference_mb (mean),51.0091,42.9232,42.0326
+model_and_inference_mb (std),1.343,0.0222,0.4253
+macro_f1 (mean),0.9536,0.9522,0.9519
+macro_f1 (std),0.0583,0.0611,0.0617
+fpr (mean),0.0047,0.0038,0.0038
+fpr (std),0.0017,0.0022,0.0022
+within_RAM_budget (mean),1.0,1.0,1.0
+within_RAM_budget (std),0.0,0.0,0.0

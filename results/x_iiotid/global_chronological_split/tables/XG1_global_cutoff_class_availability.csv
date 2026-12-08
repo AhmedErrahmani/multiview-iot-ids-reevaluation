@@ -1,0 +1,6 @@
+cutoff quantile,cutoff date,Normal (train/test),C&C (train/test),Exfiltration (train/test),Exploitation (train/test),Lateral _movement (train/test),RDOS (train/test),Reconnaissance (train/test),Tampering (train/test),Weaponization (train/test),crypto-ransomware (train/test),classes with >= 50 flows on both sides,which
+0.5,2020-01-21,221470/199885,0/2863,0/22134,117/1016,0/31596,0/141261,127590/0,36/5086,61057/6141,0/161,3,"Normal, Exploitation, Weaponization"
+0.6,2020-02-05,286961/134433,0/2863,0/22134,1133/0,9342/22222,0/141261,127590/0,36/5086,67260/0,0/161,2,"Normal, Lateral _movement"
+0.7,2020-02-18,345837/75565,924/1937,0/22134,1133/0,31596/0,0/141261,127590/0,36/5086,67260/0,0/161,2,"Normal, C&C"
+0.8,2020-02-24,371138/50180,2695/168,0/22134,1133/0,31596/0,54994/77699,127590/0,36/5086,67260/0,0/161,3,"Normal, C&C, RDOS"
+0.9,2020-02-24,372182/49165,2695/168,0/22134,1133/0,31596/0,136424/0,127590/0,36/5086,67260/0,0/161,2,"Normal, C&C"
